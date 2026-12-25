@@ -2,7 +2,7 @@
 
 A working analytics dashboard: recurring revenue, revenue movement, plan and region filters, and an account book you can search and sort. React, TypeScript and Vite, with the charts drawn by hand in SVG — no chart library, no UI kit.
 
-**Live demo:** _added below_
+**Live demo:** https://ledger-dashboard-xi.vercel.app
 
 ## What it does
 
